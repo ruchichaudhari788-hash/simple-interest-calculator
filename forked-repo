@@ -1,4 +1,3 @@
-{
-  echo '$ curl -s https://api.github.com/repos/ruchichaudhari788-hash/mcino-Introduction-to-Git-and-GitHub'
-  curl -s https://api.github.com/repos/ruchichaudhari788-hash/mcino-Introduction-to-Git-and-GitHub
-} > forked-repo
+git add forked-repo
+git commit -m "Update forked-repo with curl output"
+git push
